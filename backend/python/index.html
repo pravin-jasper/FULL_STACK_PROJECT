@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather Forecast</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  
+</head>
+
+<body class="h-full bg-sky-400 text-white">
+
+  <!-- Navbar -->
+  <nav class="px-6 py-5">
+    <div class="max-w-6xl mx-auto flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <span class="text-3xl">☀️</span>
+        <h1 class="text-2xl font-bold">WeatherNow</h1>
+      </div>
+
+      <div class="hidden md:flex gap-6 text-sm font-medium">
+        <a href="#" class="hover:text-yellow-200">Home</a>
+        <a href="#" class="hover:text-yellow-200">Forecast</a>
+        <a href="#" class="hover:text-yellow-200">Maps</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main -->
+  <main class="w-6xl mx-auto px-6 py-8">
+
+    <!-- Hero -->
+    <section class="text-center mb-10">
+      <h2 class="text-4xl md:text-6xl font-bold mb-4">
+        Check the Weather
+      </h2>
+
+      <p class="text-blue-100 mb-7">
+        Get accurate weather updates for your location.
+      </p>
+
+      <!-- Search -->
+      <div class="w-xl mx-auto flex bg-white/20 rounded-2xl p-2 border border-white/30 ">
+
+        <input type="text" placeholder="Search city..." class="flex-1 bg-transparent px-4 py-3 backdrop-blur-lg focus:outline-none placeholder:text-blue-100"/>
+
+        <button class="bg-white text-blue-600 font-semibold px-6 py-3 rounded-xl hover:bg-blue-50 ">Search</button>
+      </div>
+    </section>
+
+    <!-- Current Weather -->
+    <section class="bg-white/20 backdrop-blur-lg border border-white/30 rounded-3xl p-6 md:p-8 shadow-xl mb-8">
+
+      <div class="flex flex-col md:flex-row items-center justify-between gap-8">
+
+        <div>
+          <p class="text-blue-100 text-lg">Friday Novermber 14</p>
+
+          <h3 class="text-3xl font-bold mt-1">Thoothukudi, India</h3>
+
+          <p class="mt-3 text-blue-100">Partly Cloudy</p>
+        </div>
+
+        <div class="flex items-center gap-5">
+          <span class="text-7xl">🌤️</span>
+
+          <div>
+            <p class="text-6xl font-bold">31°</p>
+            <p class="text-blue-100">Feels like 34°</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Weather Details -->
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-8">
+
+        <div class="bg-white/10 rounded-2xl p-4 text-center">
+          <p class="text-2xl">💧</p>
+          <p class="text-sm text-blue-100 mt-2">Humidity</p>
+          <p class="text-xl font-bold">72%</p>
+        </div>
+
+        <div class="bg-white/10 rounded-2xl p-4 text-center">
+          <p class="text-2xl">💨</p>
+          <p class="text-sm text-blue-100 mt-2">Wind</p>
+          <p class="text-xl font-bold">14 km/h</p>
+        </div>
+
+        <div class="bg-white/10 rounded-2xl p-4 text-center">
+          <p class="text-2xl">🌧️</p>
+          <p class="text-sm text-blue-100 mt-2">Rain Chance</p>
+          <p class="text-xl font-bold">30%</p>
+        </div>
+
+        <div class="bg-white/10 rounded-2xl p-4 text-center">
+          <p class="text-2xl">👁️</p>
+          <p class="text-sm text-blue-100 mt-2">Visibility</p>
+          <p class="text-xl font-bold">8 km</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Forecast -->
+    <section>
+
+      <div class="flex items-center justify-between mb-5">
+        <h2 class="text-2xl font-bold">5-Day Forecast</h2>
+        <span class="text-blue-100 text-sm">Updated recently</span>
+      </div>
+
+      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4">
+
+        <!-- Day 1 -->
+        <div class="bg-white/20 backdrop-blur-lg border border-white/20
+                    rounded-2xl p-5 text-center hover:bg-white/30 transition">
+          <p class="font-semibold">Thu</p>
+          <p class="text-4xl my-4">☀️</p>
+          <p class="text-2xl font-bold">33°</p>
+          <p class="text-blue-100 text-sm">26°</p>
+        </div>
+
+        <!-- Day 2 -->
+        <div class="bg-white/20 backdrop-blur-lg border border-white/20
+                    rounded-2xl p-5 text-center hover:bg-white/30 transition">
+          <p class="font-semibold">Fri</p>
+          <p class="text-4xl my-4">🌤️</p>
+          <p class="text-2xl font-bold">32°</p>
+          <p class="text-blue-100 text-sm">25°</p>
+        </div>
+
+        <!-- Day 3 -->
+        <div class="bg-white/20 backdrop-blur-lg border border-white/20
+                    rounded-2xl p-5 text-center hover:bg-white/30 transition">
+          <p class="font-semibold">Sat</p>
+          <p class="text-4xl my-4">🌧️</p>
+          <p class="text-2xl font-bold">30°</p>
+          <p class="text-blue-100 text-sm">24°</p>
+        </div>
+
+        <!-- Day 4 -->
+        <div class="bg-white/20 backdrop-blur-lg border border-white/20
+                    rounded-2xl p-5 text-center hover:bg-white/30 transition">
+          <p class="font-semibold">Sun</p>
+          <p class="text-4xl my-4">⛅</p>
+          <p class="text-2xl font-bold">31°</p>
+          <p class="text-blue-100 text-sm">25°</p>
+        </div>
+
+        <!-- Day 5 -->
+        <div class="bg-white/20 backdrop-blur-lg border border-white/20
+                    rounded-2xl p-5 text-center hover:bg-white/30 transition">
+          <p class="font-semibold">Mon</p>
+          <p class="text-4xl my-4">🌦️</p>
+          <p class="text-2xl font-bold">29°</p>
+          <p class="text-blue-100 text-sm">24°</p>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="text-center py-8 mt-8 text-blue-100 text-sm">
+    © 2026 WeatherNow. Weather information at your fingertips.
+  </footer>
+
+</body>
+</html>
