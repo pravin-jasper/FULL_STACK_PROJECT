@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="French Fries">
+  <defs>
+    <linearGradient id="bg_g4179" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5F7F5"/>
+      <stop offset="100%" stop-color="#E2E9E3"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg_g4179)"/>
+  <circle cx="330" cy="54" r="70" fill="#FFFFFF" opacity="0.35"/>
+  <circle cx="70" cy="250" r="60" fill="#2E8B57" opacity="0.08"/>
+  
+        <ellipse cx="200" cy="244" rx="84" ry="16" fill="rgba(38,50,56,0.16)"/>
+        <g fill="#F7C343" stroke="#D99622" stroke-width="1.5">
+          <rect x="148" y="88" width="16" height="86" rx="4" transform="rotate(-12 148 88)"/>
+          <rect x="170" y="76" width="16" height="94" rx="4" transform="rotate(-4 170 76)"/>
+          <rect x="192" y="72" width="16" height="98" rx="4"/>
+          <rect x="214" y="78" width="16" height="92" rx="4" transform="rotate(6 214 78)"/>
+          <rect x="234" y="92" width="16" height="84" rx="4" transform="rotate(14 234 92)"/>
+        </g>
+        <path d="M138 144 L262 144 L244 236 L156 236 Z" fill="#D9452C"/>
+        <circle cx="200" cy="190" r="20" fill="#FFD166"/>
+</svg>
