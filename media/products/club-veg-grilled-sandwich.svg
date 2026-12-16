@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Club Veg Grilled Sandwich">
+  <defs>
+    <linearGradient id="bg_g19188" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDF7E7"/>
+      <stop offset="100%" stop-color="#F4E5BD"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg_g19188)"/>
+  <circle cx="330" cy="54" r="70" fill="#FFFFFF" opacity="0.35"/>
+  <circle cx="70" cy="250" r="60" fill="#2E8B57" opacity="0.08"/>
+  
+        <ellipse cx="200" cy="238" rx="110" ry="20" fill="rgba(38,50,56,0.15)"/>
+        <polygon points="104,204 200,104 296,204" fill="#EBB46B" stroke="#BC7A32" stroke-width="4" stroke-linejoin="round"/>
+        <polygon points="122,196 200,118 278,196" fill="#2E8B57"/>
+        <polygon points="134,192 200,126 266,192" fill="#FFD166"/>
+        <polygon points="146,188 200,134 254,188" fill="#F9E5BD"/>
+</svg>
