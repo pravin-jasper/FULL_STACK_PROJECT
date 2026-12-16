@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Belgian Dark Hot Chocolate">
+  <defs>
+    <linearGradient id="bg_g94219" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5F7F5"/>
+      <stop offset="100%" stop-color="#E2E9E3"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg_g94219)"/>
+  <circle cx="330" cy="54" r="70" fill="#FFFFFF" opacity="0.35"/>
+  <circle cx="70" cy="250" r="60" fill="#2E8B57" opacity="0.08"/>
+  
+        <ellipse cx="200" cy="242" rx="68" ry="15" fill="rgba(38,50,56,0.15)"/>
+        <line x1="214" y1="68" x2="188" y2="178" stroke="#2E8B57" stroke-width="7" stroke-linecap="round"/>
+        <path d="M150 102 L250 102 L236 232 C234 240 166 240 164 232 Z" fill="rgba(255,255,255,0.65)" stroke="#FFFFFF" stroke-width="4"/>
+        <path d="M155 122 L245 122 L234 228 C232 234 168 234 166 228 Z" fill="#8AC926"/>
+        <circle cx="248" cy="106" r="20" fill="#FFD166" stroke="#FF8C42" stroke-width="3"/>
+</svg>

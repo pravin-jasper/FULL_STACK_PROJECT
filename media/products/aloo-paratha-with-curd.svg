@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Aloo Paratha with Curd">
+  <defs>
+    <linearGradient id="bg_g92058" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDF7E7"/>
+      <stop offset="100%" stop-color="#F4E5BD"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg_g92058)"/>
+  <circle cx="330" cy="54" r="70" fill="#FFFFFF" opacity="0.35"/>
+  <circle cx="70" cy="250" r="60" fill="#2E8B57" opacity="0.08"/>
+  
+        <ellipse cx="200" cy="236" rx="110" ry="22" fill="rgba(38,50,56,0.14)"/>
+        <circle cx="200" cy="166" r="98" fill="#FAF6EE" stroke="#E2DCD0" stroke-width="4"/>
+        <circle cx="190" cy="164" r="66" fill="#E8B872" stroke="#BD7B34" stroke-width="3"/>
+        <path d="M148 164 C148 136 184 124 206 138 C226 150 220 184 192 186 C168 188 162 166 176 154 C188 144 204 152 198 166" fill="none" stroke="#B66F29" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="256" cy="134" r="26" fill="#3F7D4C" stroke="#D9A05B" stroke-width="4"/>
+</svg>
