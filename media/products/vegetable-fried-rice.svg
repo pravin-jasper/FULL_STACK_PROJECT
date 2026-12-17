@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Vegetable Fried Rice">
+  <defs>
+    <linearGradient id="bg_g70523" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDF7E7"/>
+      <stop offset="100%" stop-color="#F4E5BD"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg_g70523)"/>
+  <circle cx="330" cy="54" r="70" fill="#FFFFFF" opacity="0.35"/>
+  <circle cx="70" cy="250" r="60" fill="#2E8B57" opacity="0.08"/>
+  
+        <ellipse cx="200" cy="240" rx="102" ry="22" fill="rgba(38,50,56,0.16)"/>
+        <path d="M100 156 C100 224 146 240 200 240 C254 240 300 224 300 156 Z" fill="#263238"/>
+        <ellipse cx="200" cy="156" rx="100" ry="28" fill="#37474F"/>
+        <ellipse cx="200" cy="154" rx="90" ry="24" fill="#F4D894"/>
+        <g fill="#E45A32"><circle cx="164" cy="150" r="5"/><circle cx="222" cy="156" r="5"/><circle cx="195" cy="142" r="5"/></g><g fill="#2E8B57"><circle cx="182" cy="160" r="4"/><circle cx="238" cy="148" r="4"/><circle cx="206" cy="154" r="4"/></g>
+        <line x1="210" y1="140" x2="310" y2="82" stroke="#8C4E27" stroke-width="6" stroke-linecap="round"/>
+        <line x1="226" y1="148" x2="322" y2="96" stroke="#A66135" stroke-width="6" stroke-linecap="round"/>
+        <path d="M180 104 Q174 86 184 72 M214 98 Q208 80 218 66" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" fill="none" opacity="0.65"/>
+</svg>
