@@ -1,0 +1,8 @@
+{
+  "name": "HarvestBasket — 3D Fresh Food & Grocery Delivery",
+  "description": "Premium 3D-animated online food & grocery marketplace with live order tracking, 160 curated dishes in SQLite, smart food assistant, and Customer, Admin & Delivery portals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
