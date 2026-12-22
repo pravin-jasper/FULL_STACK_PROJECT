@@ -1,0 +1,155 @@
+@import "tailwindcss";
+
+:root {
+  --color-fresh-green: #2E8B57;
+  --color-warm-orange: #FF8C42;
+  --color-cream-white: #FFF8ED;
+  --color-golden-yellow: #FFD166;
+  --color-charcoal: #263238;
+  --font-display: 'Bricolage Grotesque', system-ui, sans-serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-body);
+    background-color: var(--color-cream-white);
+    color: var(--color-charcoal);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono, .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* 3D Perspective & Animations */
+.perspective-1200 {
+  perspective: 1200px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+@keyframes float3d {
+  0%, 100% {
+    transform: translate3d(0, 0px, 0) rotateX(0deg) rotateY(0deg);
+  }
+  50% {
+    transform: translate3d(0, -14px, 16px) rotateX(3deg) rotateY(-4deg);
+  }
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translate3d(0, 0px, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(4px, -10px, 10px) rotate(4deg);
+  }
+}
+
+@keyframes bounceFruit {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+  }
+  45% {
+    transform: translateY(-10px) scale(1.03);
+  }
+  70% {
+    transform: translateY(-3px) scale(0.99);
+  }
+}
+
+@keyframes wheelSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes scooterDrive {
+  0%, 100% {
+    transform: translate3d(0, 0px, 0) rotate(-1deg);
+  }
+  50% {
+    transform: translate3d(8px, -5px, 0) rotate(1.5deg);
+  }
+}
+
+@keyframes roadScroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes ctaGlow {
+  0%, 100% {
+    box-shadow: 0 10px 25px -5px rgba(46, 139, 87, 0.35), 0 0 0 0 rgba(46, 139, 87, 0.25);
+  }
+  50% {
+    box-shadow: 0 14px 32px -4px rgba(46, 139, 87, 0.45), 0 0 0 8px rgba(46, 139, 87, 0);
+  }
+}
+
+.animate-float-3d {
+  animation: float3d 5.5s ease-in-out infinite;
+}
+
+.animate-float-slow {
+  animation: floatSlow 6.5s ease-in-out infinite;
+}
+
+.animate-bounce-fruit {
+  animation: bounceFruit 3.6s ease-in-out infinite;
+}
+
+.animate-wheel-spin {
+  animation: wheelSpin 2.4s linear infinite;
+}
+
+.animate-scooter-drive {
+  animation: scooterDrive 2.8s ease-in-out infinite;
+}
+
+.animate-road-scroll {
+  animation: roadScroll 2.2s linear infinite;
+}
+
+.animate-cta-glow {
+  animation: ctaGlow 3s ease-in-out infinite;
+}
+
+.card-3d-hover {
+  transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.card-3d-hover:hover {
+  transform: translateY(-4px) rotateX(1.5deg);
+  box-shadow: 0 20px 38px -14px rgba(38, 50, 56, 0.14);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-3d,
+  .animate-float-slow,
+  .animate-bounce-fruit,
+  .animate-wheel-spin,
+  .animate-scooter-drive,
+  .animate-road-scroll,
+  .animate-cta-glow {
+    animation: none !important;
+  }
+  .card-3d-hover:hover {
+    transform: none !important;
+  }
+}
